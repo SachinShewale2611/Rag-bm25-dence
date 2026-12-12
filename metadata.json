@@ -1,0 +1,6 @@
+{
+  "name": "RagBench — Open-Source RAG Practice Lab",
+  "description": "An interactive open-source Retrieval-Augmented Generation workbench for practicing document chunking, BM25 and vector retrieval, in-browser Transformers.js models, evaluation, and code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
